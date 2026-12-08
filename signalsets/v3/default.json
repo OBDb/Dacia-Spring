@@ -283,7 +283,7 @@
   ]},
 { "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "3042"}, "freq": 5,
   "signals": [
-    {"id": "SPRING_HV_A_3042", "path": "Battery", "fmt": { "len": 16, "max": 16383.75, "min": -16383.75, "div": 2, "add": -16383.75, "unit": "amps" }, "name": "High voltage battery current"}
+    {"id": "SPRING_HV_A_3042", "path": "Battery", "fmt": { "len": 16, "max": 16383.75, "min": -16383.75, "div": 2, "add": -16383.75, "unit": "amps" }, "name": "High voltage battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "3064"}, "freq": 1,
   "signals": [
