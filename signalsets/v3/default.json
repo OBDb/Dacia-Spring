@@ -311,7 +311,7 @@
   ]},
 { "hdr": "DADB", "rax": "DB", "fcm1": true, "dbg": true, "cmd": {"22": "9006"}, "freq": 1,
   "signals": [
-    {"id": "SPRING_AVG_V_CELLS", "path": "Battery", "fmt": { "len": 32, "max": 30840, "min": -30840, "div": 69632, "sign": true, "unit": "volts" }, "name": "Average voltage of cells"}
+    {"id": "SPRING_AVG_V_CELLS", "path": "Battery", "fmt": { "len": 32, "max": 1000, "div": 1024, "unit": "volts" }, "name": "Sum of cell voltages"}
   ]},
 { "hdr": "DADB", "rax": "DB", "fcm1": true, "dbg": true, "cmd": {"22": "9007"}, "freq": 1,
   "signals": [
