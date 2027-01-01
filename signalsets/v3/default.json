@@ -947,6 +947,249 @@
 { "hdr": "DADF", "rax": "DF", "dbg": true, "cmd": {"22": "7088"}, "freq": 10,
   "signals": [
     {"id": "SPRING_ROTOR_T", "path": "Drivetrain", "fmt": { "len": 16, "max": 471.9921, "min": -40, "div": 128, "add": -40, "unit": "celsius" }, "name": "Rotor temperature, estimated"}
+  ]},
+{ "hdr": "742", "rax": "762", "dbg": true, "cmd": {"22": "0103"}, "freq": 0.25, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EPS_STEER_ANG", "path": "Movement", "fmt": {"len": 16, "max": 5473.5, "min": -1080, "div": 10, "add": -1080, "unit": "degrees"}, "name": "Steering wheel angle"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4004"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_HVAC_TEMP_KNOB", "path": "Climate", "fmt": {"len": 8, "max": 255, "unit": "scalar"}, "name": "Cabin temperature knob"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4005"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_HVAC_AIR_DIST", "path": "Climate", "fmt": {"len": 8, "map": {"1": {"description": "Feet", "value": "FEET"}, "2": {"description": "Middle", "value": "MIDDLE"}, "3": {"description": "Feet and middle", "value": "FEET_AND_MIDDLE"}, "8": {"description": "Windscreen", "value": "WINDSCREEN"}, "9": {"description": "Feet and windscreen", "value": "FEET_AND_WINDSCREEN"}}}, "name": "Air distribution"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4006"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_HVAC_FAN_STEP", "path": "Climate", "fmt": {"len": 8, "max": 255, "unit": "scalar"}, "name": "Cabin fan speed"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4007"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_HVAC_LAMP_AC", "path": "Climate", "fmt": {"bix": 17, "len": 1, "map": {"0": {"description": "Off", "value": "OFF"}, "1": {"description": "On", "value": "ON"}}}, "name": "Air conditioning indicator"},
+    {"id": "SPRING_HVAC_LAMP_RECIRC", "path": "Climate", "fmt": {"bix": 7, "len": 1, "map": {"0": {"description": "Off", "value": "OFF"}, "1": {"description": "On", "value": "ON"}}}, "name": "Recirculation indicator"},
+    {"id": "SPRING_HVAC_LAMP_REAR_DEFOG", "path": "Climate", "fmt": {"bix": 21, "len": 1, "map": {"0": {"description": "Off", "value": "OFF"}, "1": {"description": "On", "value": "ON"}}}, "name": "Rear window heater indicator"},
+    {"id": "SPRING_HVAC_LAMP_MAX", "path": "Climate", "fmt": {"bix": 2, "len": 1, "map": {"0": {"description": "Off", "value": "OFF"}, "1": {"description": "On", "value": "ON"}}}, "name": "Maximum cooling indicator"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "425A"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_HVAC_REAR_DEFOG_REQ", "path": "Climate", "fmt": {"len": 1, "map": {"0": {"description": "No", "value": "NO"}, "1": {"description": "Yes", "value": "YES"}}}, "name": "Rear window heater requested"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "425D"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_HVAC_FAN_RUN", "path": "Climate", "fmt": {"len": 1, "map": {"0": {"description": "No", "value": "NO"}, "1": {"description": "Yes", "value": "YES"}}}, "name": "Cabin fan running"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4342"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_HVAC_REAR_DEFOG_RUN", "path": "Climate", "fmt": {"len": 1, "map": {"0": {"description": "No", "value": "NO"}, "1": {"description": "Yes", "value": "YES"}}}, "name": "Rear window heater running"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4356"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_HVAC_AC_COMP_RUN", "path": "Climate", "fmt": {"len": 1, "map": {"0": {"description": "No", "value": "NO"}, "1": {"description": "Yes", "value": "YES"}}}, "name": "Air conditioning compressor running"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4357"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_HVAC_COOL_LVL", "path": "Climate", "fmt": {"len": 8, "max": 255, "unit": "scalar"}, "name": "Cooling level"}
+  ]},
+{ "hdr": "745", "rax": "765", "dbg": true, "cmd": {"22": "60FA"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_DOOR_PASSENGER", "path": "Doors", "fmt": {"len": 8, "map": {"1": {"description": "Closed", "value": "CLOSED"}, "2": {"description": "Open", "value": "OPEN"}}}, "name": "Passenger door"}
+  ]},
+{ "hdr": "745", "rax": "765", "dbg": true, "cmd": {"22": "60FB"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_DOOR_DRIVER", "path": "Doors", "fmt": {"len": 8, "map": {"1": {"description": "Closed", "value": "CLOSED"}, "2": {"description": "Open", "value": "OPEN"}}}, "name": "Driver door"}
+  ]},
+{ "hdr": "745", "rax": "765", "dbg": true, "cmd": {"22": "60FC"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_DOOR_REAR_LEFT", "path": "Doors", "fmt": {"len": 8, "map": {"1": {"description": "Closed", "value": "CLOSED"}, "2": {"description": "Open", "value": "OPEN"}}}, "name": "Rear left door"}
+  ]},
+{ "hdr": "745", "rax": "765", "dbg": true, "cmd": {"22": "60FD"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_DOOR_REAR_RIGHT", "path": "Doors", "fmt": {"len": 8, "map": {"1": {"description": "Closed", "value": "CLOSED"}, "2": {"description": "Open", "value": "OPEN"}}}, "name": "Rear right door"}
+  ]},
+{ "hdr": "DA2D", "rax": "2D", "dbg": true, "cmd": {"22": "0100"}, "freq": 0.25, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_ABS_STEER_ANG", "path": "Movement", "fmt": {"len": 16, "max": 3276.8, "min": -3276.7, "div": 10, "add": -3276.7, "unit": "degrees"}, "name": "Steering wheel angle"}
+  ]},
+{ "hdr": "DA2D", "rax": "2D", "dbg": true, "cmd": {"22": "4B04"}, "freq": 0.25, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_ABS_VSS", "path": "Movement", "fmt": {"len": 16, "max": 655.35, "div": 100, "unit": "kilometersPerHour"}, "name": "Vehicle speed", "suggestedMetric": "speed"}
+  ]},
+{ "hdr": "DA2D", "rax": "2D", "dbg": true, "cmd": {"22": "4B06"}, "freq": 30, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_ABS_ODO", "path": "Trips", "fmt": {"bix": 4, "len": 28, "max": 2684354.55, "div": 100, "unit": "kilometers"}, "name": "Odometer", "suggestedMetric": "odometer"}
+  ]},
+{ "hdr": "DA2D", "rax": "2D", "dbg": true, "cmd": {"22": "4B0E"}, "freq": 1, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_ABS_BRAKE_P", "path": "Movement", "fmt": {"len": 8, "max": 255, "unit": "scalar"}, "name": "Brake pressure"}
+  ]},
+{ "hdr": "DA2D", "rax": "2D", "dbg": true, "cmd": {"22": "4B11"}, "freq": 0.25, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_ABS_BRAKE_PEDAL", "path": "Movement", "fmt": {"len": 8, "map": {"0": {"description": "Released", "value": "RELEASED"}, "1": {"description": "Pressed", "value": "PRESSED"}}}, "name": "Brake pedal"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "0129"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_12V_V", "path": "Electrical", "fmt": {"len": 16, "max": 655.35, "div": 100, "unit": "volts"}, "name": "Starter battery voltage", "suggestedMetric": "starterBatteryVoltage"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "019D"}, "freq": 0.25, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_MOTOR_RPM", "path": "Drivetrain", "fmt": {"len": 16, "max": 32767, "min": -32768, "add": -32768, "unit": "rpm"}, "name": "Motor speed"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "01B9"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_SOC_WHOLE", "path": "Battery", "fmt": {"len": 8, "max": 255, "unit": "percent"}, "name": "State of charge", "suggestedMetric": "stateOfCharge"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "01BA"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_READY", "path": "Drivetrain", "fmt": {"len": 8, "map": {"0": {"description": "No", "value": "NO"}, "1": {"description": "Ready", "value": "READY"}}}, "name": "Vehicle ready"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "01F0"}, "freq": 0.25, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_VSS", "path": "Movement", "fmt": {"len": 16, "max": 655.35, "div": 100, "unit": "kilometersPerHour"}, "name": "Vehicle speed", "suggestedMetric": "speed"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "01F5"}, "freq": 0.25, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_ACCEL_PEDAL", "path": "Movement", "fmt": {"len": 16, "max": 6553.5, "div": 10, "unit": "percent"}, "name": "Accelerator pedal position", "suggestedMetric": "throttlePosition"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "020D"}, "freq": 1, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_GEAR", "path": "Drivetrain", "fmt": {"len": 8, "map": {"2": {"description": "R", "value": "R"}, "3": {"description": "N", "value": "N"}, "4": {"description": "D", "value": "D"}, "7": {"description": "B", "value": "B"}}}, "name": "Gear selector", "suggestedMetric": "gearSelector"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "0299"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_ECO_MODE", "path": "Drivetrain", "fmt": {"bix": 7, "len": 1, "map": {"0": {"description": "Off", "value": "OFF"}, "1": {"description": "On", "value": "ON"}}}, "name": "Eco mode"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "02A3"}, "freq": 0.25, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_MOTOR_TRQ", "path": "Drivetrain", "fmt": {"len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters"}, "name": "Motor torque"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "02BD"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_AAT", "path": "Climate", "fmt": {"len": 16, "max": 205.0005, "min": -59.9995, "mul": 0.0040436408, "add": -59.9995, "unit": "celsius"}, "name": "Ambient air temperature"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "304E"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_AC_V", "path": "Battery", "fmt": {"len": 16, "max": 65535, "unit": "volts"}, "name": "Mains voltage"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "3050"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_CHARGING", "path": "Battery", "fmt": {"len": 8, "map": {"0": {"description": "No", "value": "NO"}, "1": {"description": "Yes", "value": "YES"}}}, "name": "Charging", "suggestedMetric": "isCharging"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "3052"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_AC_A", "path": "Battery", "fmt": {"len": 8, "max": 255, "unit": "amps"}, "name": "Mains current"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "305A"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_PLUG", "path": "Battery", "fmt": {"len": 8, "map": {"0": {"description": "None", "value": "NONE"}, "1": {"description": "Ac", "value": "AC"}, "2": {"description": "Dc", "value": "DC"}}}, "name": "Charging plug", "suggestedMetric": "pluggedIn"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "3071"}, "freq": 30, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_SOC_MIN_SET", "path": "Battery", "fmt": {"len": 8, "max": 255, "unit": "percent"}, "name": "Minimum state of charge setting"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "30A2"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_CHG_STATE", "path": "Battery", "fmt": {"len": 8, "map": {"0": {"description": "None", "value": "NONE"}, "1": {"description": "Waiting", "value": "WAITING"}, "2": {"description": "Finished", "value": "FINISHED"}, "3": {"description": "Charging", "value": "CHARGING"}}}, "name": "Charging state"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "30D5"}, "freq": 10, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_AVG_CONS", "path": "Trips", "fmt": {"len": 8, "max": 25.5, "div": 10, "unit": "kilowattHoursPer100Kilometers"}, "name": "Average energy consumption"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "F40D"}, "freq": 0.25, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_VSS_INT", "path": "Movement", "fmt": {"len": 8, "max": 255, "unit": "kilometersPerHour"}, "name": "Vehicle speed", "suggestedMetric": "speed"}
+  ]},
+{ "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "F4A6"}, "freq": 30, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_EVC_ODO", "path": "Trips", "fmt": {"len": 32, "max": 429496729.5, "div": 10, "unit": "kilometers"}, "name": "Odometer", "suggestedMetric": "odometer"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "9084"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V97", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 97 voltage"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "9085"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V98", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 98 voltage"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "9086"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V99", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 99 voltage"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "9087"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V100", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 100 voltage"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "9088"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V101", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 101 voltage"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "9089"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V102", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 102 voltage"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "908A"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V103", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 103 voltage"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "908B"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V104", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 104 voltage"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "908C"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V105", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 105 voltage"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "908D"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V106", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 106 voltage"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "908E"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V107", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 107 voltage"}
+  ]},
+{ "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "908F"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_CELL_V108", "path": "Battery.Cells", "fmt": {"len": 16, "max": 63.999, "div": 1024, "unit": "volts"}, "name": "Cell 108 voltage"}
+  ]},
+{ "hdr": "DADD", "rax": "DD", "dbg": true, "cmd": {"22": "5004"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_OBC_AC_V", "path": "Battery", "fmt": {"len": 16, "max": 6553.5, "div": 10, "unit": "volts"}, "name": "On-board charger mains voltage"}
+  ]},
+{ "hdr": "DADD", "rax": "DD", "dbg": true, "cmd": {"22": "5005"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_OBC_AC_A", "path": "Battery", "fmt": {"len": 16, "max": 6553.5, "div": 10, "unit": "amps"}, "name": "On-board charger mains current"}
+  ]},
+{ "hdr": "DADD", "rax": "DD", "dbg": true, "cmd": {"22": "5006"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_OBC_OUT_V", "path": "Battery", "fmt": {"len": 16, "max": 6553.5, "div": 10, "unit": "volts"}, "name": "On-board charger output voltage"}
+  ]},
+{ "hdr": "DADD", "rax": "DD", "dbg": true, "cmd": {"22": "5007"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_OBC_OUT_A", "path": "Battery", "fmt": {"len": 16, "max": 6553.5, "div": 10, "unit": "amps"}, "name": "On-board charger output current"}
+  ]},
+{ "hdr": "DADF", "rax": "DF", "dbg": true, "cmd": {"22": "3008"}, "freq": 30, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_INV_ODO", "path": "Trips", "fmt": {"len": 32, "max": 42949672.95, "div": 100, "unit": "kilometers"}, "name": "Odometer", "suggestedMetric": "odometer"}
+  ]},
+{ "hdr": "DADF", "rax": "DF", "dbg": true, "cmd": {"22": "300A"}, "freq": 5, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_INV_12V_V", "path": "Electrical", "fmt": {"len": 16, "max": 655.35, "div": 100, "unit": "volts"}, "name": "Starter battery voltage", "suggestedMetric": "starterBatteryVoltage"}
+  ]},
+{ "hdr": "DADF", "rax": "DF", "dbg": true, "cmd": {"22": "300E"}, "freq": 1, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_INV_HV_V_300E", "path": "Drivetrain", "fmt": {"len": 16, "max": 65535, "unit": "volts"}, "name": "Inverter high voltage", "suggestedMetric": "tractionBatteryVoltage"}
+  ]},
+{ "hdr": "DADF", "rax": "DF", "dbg": true, "cmd": {"22": "301D"}, "freq": 1, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_INV_HV_A_301D", "path": "Drivetrain", "fmt": {"len": 16, "max": 6053.5, "min": -500, "div": 10, "add": -500, "unit": "amps"}, "name": "Inverter high voltage current", "suggestedMetric": "tractionBatteryCurrent"}
+  ]},
+{ "hdr": "DADF", "rax": "DF", "dbg": true, "cmd": {"22": "3025"}, "freq": 0.25, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_INV_MOTOR_TRQ", "path": "Drivetrain", "fmt": {"len": 16, "max": 6353.5, "min": -200, "div": 10, "add": -200, "unit": "newtonMeters"}, "name": "Motor torque"}
+  ]},
+{ "hdr": "DADF", "rax": "DF", "dbg": true, "cmd": {"22": "3028"}, "freq": 0.25, "filter": { "years": [2026] },
+  "signals": [
+    {"id": "SPRING_INV_MOTOR_RPM", "path": "Drivetrain", "fmt": {"len": 16, "max": 53535, "min": -12000, "add": -12000, "unit": "rpm"}, "name": "Motor speed"}
   ]}
 ],
 "signalGroups": [
