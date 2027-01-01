@@ -1,5 +1,7 @@
 references:
   - "https://en.wikipedia.org/wiki/Renault_Kwid#Dacia_Spring_Electric"
+  - "https://en.wikipedia.org/wiki/Dacia_Spring"
+  - "https://de.wikipedia.org/wiki/Dacia_Spring"
 
 generations:
   - name: "First Generation (2021-2022)"
@@ -14,5 +16,15 @@ generations:
 
   - name: "First Generation (2024 Facelift)"
     start_year: 2024
-    end_year: null
+    end_year: 2025
     description: "The refreshed Spring was unveiled on February 21, 2024, showcasing a revamped front and rear fascia designs, along with newly styled headlights and taillights. This generation update represents the most significant styling refresh since the model's introduction. The 2024 version was now produced in a right-hand drive format for UK and Irish markets, expanding the model's availability to left-side traffic regions. The vehicle continued to offer both the standard 33 kW motor and the Extreme variant with the 48 kW motor."
+
+  - name: "First Generation (2026 LFP Update)"
+    start_year: 2026
+    end_year: 2026
+    description: "Unveiled in October 2025 with deliveries starting from December 2025 as model year 2026, the final technical update of the first-generation Dacia Spring (CMF-A platform) replaced the earlier NMC battery with a 24.3 kWh LFP (lithium iron phosphate) battery pack (108 cells in series), increased DC fast charging to 40 kW, and introduced upgraded 52 kW (70 hp) and 75 kW (100 hp) electric motors. While many 29-bit LBC diagnostic identifiers remain shared with earlier models, the LFP pack adds cells 97 to 108 and updated UDS diagnostic identifiers across the EVC, OBC, INV, ABS, EPS, HVAC, and UCH modules."
+
+  - name: "Second Generation (BBG)"
+    start_year: 2027
+    end_year: null
+    description: "Unveiled in September 2026 for the 2027 model year, the second-generation Dacia Spring (BBG) moved from the Chinese-built CMF-A platform to the European platform shared with the Renault Twingo E-Tech Electric, produced in Novo Mesto, Slovenia."
